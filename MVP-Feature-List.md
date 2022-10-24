@@ -1,6 +1,6 @@
 # Main Features
 
-## 1. New account creation, log in, log out, and guest/demo login
+## 1. User Authentication
 * Users can sign up, log in, and log out.
 * Users can use a demo login to try the site.
 * Users can't use any features without logging in.
